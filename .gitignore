@@ -1,0 +1,42 @@
+# 🔒 Environment variables
+.env
+.env.*
+*.env
+
+# 🐍 Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# 📦 Virtual environment
+venv/
+env/
+.venv/
+
+# 🧪 Testing
+.pytest_cache/
+coverage/
+htmlcov/
+
+# 📝 Logs
+*.log
+
+# 🧠 IDE files
+.vscode/
+.idea/
+
+# 🖥️ OS files
+.DS_Store
+Thumbs.db
+
+# 📦 Build / dist
+build/
+dist/
+*.egg-info/
+
+# 🐳 Docker (optional ignore)
+docker-compose.override.yml
+
+# 🔑 Secrets
+secrets.json
